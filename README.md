@@ -102,8 +102,12 @@ Explore my latest project powered by Gen AI agents and real-time research:
 <table border="0" width="100%">
   <tr>
     <td width="60%" align="center" valign="middle">
-      <a href="https://git.io/awesome-stats-card" target="_blank">
-        <img src="https://awesome-github-stats.azurewebsites.net/user-stats/ambidextrous9?cardType=octocat&theme=vue&fontFamily=Exo%202&preferLogin=false" alt="Sushovan's GitHub stats" width="100%" />
+      <a href="https://github.com/stats-organization/github-stats-extended" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=ambideXtrous9&show_icons=true&include_all_commits=true&hide_border=true&theme=vue-dark">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=ambideXtrous9&show_icons=true&include_all_commits=true&hide_border=true&theme=vue">
+          <img src="https://github-stats-extended.vercel.app/api?username=ambideXtrous9&show_icons=true&include_all_commits=true&hide_border=true&theme=vue" alt="Sushovan's GitHub stats" width="100%" />
+        </picture>
       </a>
     </td>
     <td width="40%" align="center" valign="middle">
