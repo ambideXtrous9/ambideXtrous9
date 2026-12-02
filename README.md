@@ -74,8 +74,8 @@
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Comet.png" alt="Comet" width="32" height="32" valign="middle" /> Featured App
 
-Explore my latest project powered by Gen AI agents and real-time research:  
-👉 **[AI Research Agent App](https://ambidextrous.streamlit.app/)** &nbsp; [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ambidextrous.streamlit.app/)
+Explore my latest multi-agent AI portfolio powered by autonomous research, voice agents, and vision labs:  
+👉 **[AI Portfolio & Multi-Agent Hub](https://portfolio-agent-ai.vercel.app/?page=home)** &nbsp; [![Open in Vercel](https://img.shields.io/badge/-Open%20in%20Vercel-262730?style=flat&logo=vercel&logoColor=white&labelColor=0E1117)](https://portfolio-agent-ai.vercel.app/?page=home)
 
 ---
 
